@@ -1,0 +1,21 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Local env
+.env
+.env.local
+
+# Credentials — never commit any JSON key file
+*.json
+!package.json
+!package-lock.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Claude Code local prefs (personal). Keep .claude/commands and .claude/skills tracked.
+.claude/settings.local.json

@@ -1,0 +1,25 @@
+{
+  "name": "gemini-3-5-flash-playground",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Node.js playground for gemini-3.5-flash on Vertex AI.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "ex:hello": "node examples/01-hello.js",
+    "ex:stream": "node examples/02-stream.js",
+    "ex:chat": "node examples/03-chat.js",
+    "ex:system": "node examples/04-system-instruction.js",
+    "ex:multimodal": "node examples/05-multimodal.js",
+    "ex:structured": "node examples/06-structured.js",
+    "ex:tools": "node examples/07-tools.js",
+    "ex:thinking": "node examples/08-thinking.js",
+    "ex:long": "node examples/09-long-context.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.0.1",
+    "dotenv": "^17.0.0"
+  }
+}
